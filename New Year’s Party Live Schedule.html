@@ -29,23 +29,23 @@ h1{font-size:1.4rem;margin:8px 0 2px}
 <div class="sub">Live schedule · updates automatically <span id="upd"></span></div>
 <div class="hero"><small id="hl">Now</small><b id="hn">–</b><span id="hs"></span></div>
 <div id="list"></div>
-<div class="demo">
+<!-- <div class="demo">
 <b>Demo clock</b> (remove this block for the real event)<br>
 <span id="dt"></span>
 <input type="range" id="sl" min="1140" max="1500" step="5" value="1360">
 <button id="real">Use real time</button>
-</div>
+</div> -->
 </main>
 <script>
 // ---- CONFIG ----
 // Paste your Google Sheet "Publish to web → CSV" link here when hosting the page yourself.
 // Columns: time (HH:MM, 24h), title, location, note. Times after midnight (00:15) count as next day.
-const SHEET_CSV_URL = "";
+const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQAl1HC2mnhdMYPd-lrdU4AljqzJ5DXO7fhpCywejGzTjyXxosi6W6dRE1VunqQqoa807h_zXz1Xu88/pub?gid=0&single=true&output=csv";
 const DEMO = [
 ["20:00","Doors open","Main entrance","Bring your ticket QR code"],
-["20:30","DJ set begins","Main stage","Request songs on the song page"],
-["21:30","Dance contest","Dance floor","Sign up at the DJ booth"],
-["22:30","Trivia on the big screen","Main hall","Play from your phone"],
+["20:30","Take Your Seat"],
+["21:30","","",""],
+["22:30","","Main hall","Play from your phone"],
 ["23:15","Clap-o-meter battle","Main hall","Which section is loudest?"],
 ["23:50","Countdown starts","Main stage","Everyone to the main hall!"],
 ["00:00","🎉 Happy New Year!","Everywhere","Confetti time"],
