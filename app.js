@@ -1,16 +1,16 @@
 // Paste your Google Sheet "Publish to web → CSV" link here when hosting the page yourself.
 // Columns: time (HH:MM, 24h), title, location, note. Times after midnight (00:15) count as next day.
-const SHEET_CSV_URL = "";
+const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSBWMtJRhjIYlYfqUg2Kxu3rNmzy-2Qxc81Otu9r8uFTDT_4lcKdT6p1EwI4fLLqzjr6aLWKSWpa6pY/pub?output=csv";
 const DEMO = [
-  ["20:00", "Doors open", "Main entrance", "Bring your ticket QR code"],
-  ["20:30", "DJ set begins", "Main stage", "Request songs on the song page"],
-  ["21:30", "Dance contest", "Dance floor", "Sign up at the DJ booth"],
-  ["22:30", "Trivia on the big screen", "Main hall", "Play from your phone"],
-  ["23:15", "Clap-o-meter battle", "Main hall", "Which section is loudest?"],
-  ["23:50", "Countdown starts", "Main stage", "Everyone to the main hall!"],
-  ["00:00", "🎉 Happy New Year!", "Everywhere", "Confetti time"],
-  ["00:20", "Group photo", "Main stage", "Smile!"],
-  ["01:00", "Party ends", "Main entrance", "Parents’ pickup point: Gate B"]
+  ["20:00", "***", "***", "***"],
+  ["20:30", "***", "***", "***"],
+  ["21:30", "***", "***", "***"],
+  ["22:30", "***", "***", "***"],
+  ["23:15", "***", "***", "***"],
+  ["23:50", "***", "***", "***"],
+  ["00:00", "***", "***", "***"],
+  ["00:20", "***", "***", "***"],
+  ["01:00", "***", "***", "***"]
 ];
 let rows = DEMO;
 const mins = t => {
