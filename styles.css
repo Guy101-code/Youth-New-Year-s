@@ -1,0 +1,204 @@
+:root {
+  --bg: #08090a;
+  --card: #f1f2f3;
+  --text: #202225;
+  --muted: #686c72;
+  --time: #087e91;
+  --accent: #aeb3b8;
+  --now: #e7e9eb;
+  --line: #b7bac0;
+  --item-bg: #0b0c0e;
+  --item-now: #111417;
+  --item-text: #d8dbde;
+  --item-muted: #b0b6bd;
+  --item-line: #1b1e22;
+  --item-time: #72d9e8;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #08090a;
+    --card: #1b1d20;
+    --text: #d8dbde;
+    --muted: #a6abb2;
+    --time: #72d9e8;
+    --accent: #bcc2c8;
+    --now: #30343a;
+    --line: #4b5057;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #08090a;
+  --card: #1b1d20;
+  --text: #d8dbde;
+  --muted: #a6abb2;
+  --time: #72d9e8;
+  --accent: #bcc2c8;
+  --now: #30343a;
+  --line: #4b5057;
+}
+
+html {
+  scroll-padding-top: env(safe-area-inset-top, 0px);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+h1 {
+  font-size: 1.4rem;
+  margin: 8px 0 2px;
+  color: #d8dbde;
+}
+
+.sub {
+  color: #a6abb2;
+  font-size: .9rem;
+  margin-bottom: 14px;
+}
+
+.hero {
+  background:
+    linear-gradient(115deg, rgba(255,255,255,.22) 0%, transparent 18%, rgba(255,255,255,.045) 42%, transparent 58%),
+    linear-gradient(135deg, #50565d 0%, #292d32 48%, #444a50 70%, #25292e 100%);
+  color: #d8dbde;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 14px;
+  border: 1px solid #555c63;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.28),
+    inset 0 -1px 0 rgba(0,0,0,.35),
+    0 8px 24px rgba(0,0,0,.38);
+}
+
+.hero small {
+  opacity: .85;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  font-size: .72rem;
+}
+
+.hero b {
+  display: block;
+  font-size: 1.3rem;
+  margin: 2px 0;
+}
+
+.hero-time {
+  color: #72d9e8;
+  font-weight: 700;
+}
+
+.item {
+  display: flex;
+  gap: 12px;
+  color: var(--item-text);
+  background:
+    linear-gradient(110deg, rgba(255,255,255,.045) 0%, transparent 24%, rgba(255,255,255,.012) 48%, transparent 72%),
+    linear-gradient(180deg, rgba(255,255,255,.025), transparent 32%, rgba(0,0,0,.12)),
+    repeating-linear-gradient(0deg, rgba(255,255,255,.006) 0, rgba(255,255,255,.006) 1px, transparent 1px, transparent 3px),
+    var(--item-bg);
+  border: 1px solid var(--item-line);
+  border-radius: 14px;
+  padding: 12px;
+  margin-bottom: 8px;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.08),
+    inset 0 -1px 0 rgba(0,0,0,.28),
+    0 4px 12px rgba(0,0,0,.3);
+}
+
+.item.now {
+  background:
+    linear-gradient(110deg, rgba(255,255,255,.06) 0%, transparent 30%, rgba(255,255,255,.015) 58%, transparent 78%),
+    linear-gradient(180deg, rgba(255,255,255,.035), transparent 38%, rgba(0,0,0,.15)),
+    repeating-linear-gradient(0deg, rgba(255,255,255,.008) 0, rgba(255,255,255,.008) 1px, transparent 1px, transparent 3px),
+    var(--item-now);
+  border-color: var(--item-line);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.1),
+    inset 0 -1px 0 rgba(0,0,0,.3),
+    0 0 0 1px rgba(200,205,210,.18),
+    0 5px 16px rgba(0,0,0,.24);
+}
+
+.item.past {
+  opacity: .5;
+}
+
+.t {
+  min-width: 56px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--item-time);
+}
+
+.item h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.item p {
+  margin: 2px 0 0;
+  color: var(--item-muted);
+  font-size: .85rem;
+}
+
+.badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #edf0f2 0%, #979fa6 48%, #d9dde0 100%);
+  color: #202225;
+  border-radius: 99px;
+  font-size: .65rem;
+  padding: 1px 8px;
+  margin-left: 6px;
+  vertical-align: middle;
+  border: 1px solid rgba(255,255,255,.55);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.8);
+}
+
+.badge.next {
+  background: linear-gradient(135deg, #cfd3d7 0%, #7d8389 48%, #bfc4c9 100%);
+  color: #16181a;
+}
+
+.demo {
+  background:
+    linear-gradient(145deg, rgba(255,255,255,.08), transparent 35%),
+    var(--card);
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  padding: 12px;
+  margin-top: 16px;
+  font-size: .85rem;
+  color: var(--muted);
+}
+
+.demo input {
+  width: 100%;
+}
+
+.demo button {
+  margin-top: 6px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid #9da2a8;
+  background: linear-gradient(180deg, #dde0e3 0%, #92989e 100%);
+  color: #202225;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.7);
+}
